@@ -11,14 +11,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261202T205605Z
+DTSTAMP:20261204T003443Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - Kaohsiung 2027
-DESCRIPTION:Starts at 16:00\, ends at 15:59.\n\nhttps://leekduck.com/events
+DESCRIPTION:Starts at 01:00\, ends at 09:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-kaohsiung-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
-DTSTART;VALUE=DATE:20270218
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-
+ kaohsiung-2027.jpg
+DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -27,14 +28,34 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027
+DTSTAMP:20261204T003443Z
+SUMMARY:[PGT] Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
+DESCRIPTION:Starts at 09:00\, ends at 11:00.\n\nhttps://leekduck.com/events
+ /ultra-night-pokemon-go-tour-alola-kaohsiung-2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung
+ -2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-nigh
+ t-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[PGT] Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261202T205605Z
+DTSTAMP:20261204T003443Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - Los Angeles 2027
-DESCRIPTION:Starts at 08:00\, ends at 07:59.\n\nhttps://leekduck.com/events
+DESCRIPTION:Starts at 17:00\, ends at 01:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-los-angeles-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alol
+ a-los-angeles-2027.jpg
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270223
 BEGIN:VALARM
@@ -44,16 +65,36 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027
+DTSTAMP:20261204T003443Z
+SUMMARY:[PGT] Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
+DESCRIPTION:Starts at 02:00\, ends at 04:00.\n\nhttps://leekduck.com/events
+ /ultra-night-pokemon-go-tour-alola-los-angeles-2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angel
+ es-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-ni
+ ght-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270223
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[PGT] Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027
-DTSTAMP:20261202T205605Z
+DTSTAMP:20261204T003443Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - Global 2027
-DESCRIPTION:Starts at 00:00\, ends at 23:59.\n\nhttps://leekduck.com/events
+DESCRIPTION:Starts at 10:00\, ends at 18:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-global-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
-DTSTART:20270227T000000
-DTEND:20270228T235959
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-glo
+ bal-2027.jpg
+DTSTART:20270227T100000
+DTEND:20270228T180000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[PGT] Pokémon GO Tour: Alola - Global 2027
