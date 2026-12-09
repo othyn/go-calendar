@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:season-25-daydream-destinations
-DTSTAMP:20261208T102845Z
+DTSTAMP:20261209T103600Z
 SUMMARY:[S] Daydream Destinations
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/events
  /season-25-daydream-destinations/
