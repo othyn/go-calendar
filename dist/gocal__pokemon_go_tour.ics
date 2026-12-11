@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261210T135307Z
+DTSTAMP:20261211T142454Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - Kaohsiung 2027
 DESCRIPTION:Starts at 01:00\, ends at 09:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-kaohsiung-2027/
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261210T135307Z
+DTSTAMP:20261211T142454Z
 SUMMARY:[PGT] Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
 DESCRIPTION:Starts at 09:00\, ends at 11:00.\n\nhttps://leekduck.com/events
  /ultra-night-pokemon-go-tour-alola-kaohsiung-2027/
@@ -48,7 +48,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261210T135307Z
+DTSTAMP:20261211T142454Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - Los Angeles 2027
 DESCRIPTION:Starts at 17:00\, ends at 01:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-los-angeles-2027/
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261210T135307Z
+DTSTAMP:20261211T142454Z
 SUMMARY:[PGT] Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
 DESCRIPTION:Starts at 02:00\, ends at 04:00.\n\nhttps://leekduck.com/events
  /ultra-night-pokemon-go-tour-alola-los-angeles-2027/
@@ -85,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027
-DTSTAMP:20261210T135307Z
+DTSTAMP:20261211T142454Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - Global 2027
 DESCRIPTION:Starts at 10:00\, ends at 18:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-global-2027/
