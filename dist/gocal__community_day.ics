@@ -10,41 +10,26 @@ X-WR-CALDESC:All Pokémon GO Community Day events\, in your local time\, au
 REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
-UID:december-communityday2026
-DTSTAMP:20261214T132002Z
-SUMMARY:[CD] December Community Day 2026
-DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
- /december-communityday2026/
-URL:https://leekduck.com/events/december-communityday2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
- 026/2026-12-12-december-communityday2026/december-2026-community-day.jpg
-DTSTART:20261212T140000
-DTEND:20261213T170000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[CD] December Community Day 2026
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261214T132002Z
-SUMMARY:[CD] January Community Day Classic
+DTSTAMP:20261215T190314Z
+SUMMARY:[CD] Treecko Community Day Classic
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /january-communitydayclassic2027/
 URL:https://leekduck.com/events/january-communitydayclassic2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-02-january-communitydayclassic2027/treecko-community-day-class
+ ic.jpg
 DTSTART:20270102T140000
 DTEND:20270102T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[CD] January Community Day Classic
+DESCRIPTION:[CD] Treecko Community Day Classic
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[CD] January Community Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /january-communityday2027/
@@ -60,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[CD] February Community Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /february-communityday2027/
