@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261215T190314Z
+DTSTAMP:20261216T112736Z
 SUMMARY:[CD] Treecko Community Day Classic
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /january-communitydayclassic2027/
@@ -29,23 +29,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261215T190314Z
-SUMMARY:[CD] January Community Day
+DTSTAMP:20261216T112736Z
+SUMMARY:[CD] Charcadet Community Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /january-communityday2027/
 URL:https://leekduck.com/events/january-communityday2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-16-january-communityday2027/charcadet-community-day.jpg
 DTSTART:20270116T140000
 DTEND:20270116T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[CD] January Community Day
+DESCRIPTION:[CD] Charcadet Community Day
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261215T190314Z
+DTSTAMP:20261216T112736Z
 SUMMARY:[CD] February Community Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /february-communityday2027/
