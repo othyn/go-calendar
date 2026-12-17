@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:holiday-gift-timed-research
-DTSTAMP:20261216T112736Z
+DTSTAMP:20261217T051724Z
 SUMMARY:[TR] Holiday Gift Timed Research
 DESCRIPTION:Starts at 00:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /holiday-gift-timed-research/
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:duolingo-timed-research-2026
-DTSTAMP:20261216T112736Z
+DTSTAMP:20261217T051724Z
 SUMMARY:[TR] Pokémon GO and Duolingo Timed Research
 DESCRIPTION:Starts at 10:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /duolingo-timed-research-2026/
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-xp-every-day
-DTSTAMP:20261216T112736Z
+DTSTAMP:20261217T051724Z
 SUMMARY:[TR] Earn XP Every Day
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/events
  /earn-xp-every-day/
