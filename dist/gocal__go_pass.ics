@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:go-pass-december-2026
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[GP] GO Pass: December
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/events
  /go-pass-december-2026/
@@ -23,6 +23,23 @@ DTEND;VALUE=DATE:20270106
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[GP] GO Pass: December
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:go-pass-january-2027
+DTSTAMP:20261219T043630Z
+SUMMARY:[GP] GO Pass: January
+DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/events
+ /go-pass-january-2027/
+URL:https://leekduck.com/events/go-pass-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270203
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[GP] GO Pass: January
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
