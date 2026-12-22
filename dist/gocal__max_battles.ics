@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-makeup
-DTSTAMP:20261221T045116Z
+DTSTAMP:20261222T060538Z
 SUMMARY:[MB] [Makeup] Gigantamax Inteleon Max Battle Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /gigantamax-inteleon-max-battle-day-makeup/
@@ -28,19 +28,20 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:max-battle-day-january-2027
-DTSTAMP:20261221T045116Z
-SUMMARY:[MB] Max Battle Day
+UID:gigantamax-toxtricity-max-battle-day-2027
+DTSTAMP:20261222T060538Z
+SUMMARY:[MB] Gigantamax Toxtricity Max Battle Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
- /max-battle-day-january-2027/
-URL:https://leekduck.com/events/max-battle-day-january-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+ /gigantamax-toxtricity-max-battle-day-2027/
+URL:https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtri
+ city-max-battle-day.jpg
 DTSTART:20270123T140000
 DTEND:20270123T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[MB] Max Battle Day
+DESCRIPTION:[MB] Gigantamax Toxtricity Max Battle Day
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
