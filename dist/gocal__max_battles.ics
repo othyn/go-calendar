@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-makeup
-DTSTAMP:20261224T053247Z
+DTSTAMP:20261225T051914Z
 SUMMARY:[MB] [Makeup] Gigantamax Inteleon Max Battle Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /gigantamax-inteleon-max-battle-day-makeup/
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-toxtricity-max-battle-day-2027
-DTSTAMP:20261224T053247Z
+DTSTAMP:20261225T051914Z
 SUMMARY:[MB] Gigantamax Toxtricity Max Battle Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /gigantamax-toxtricity-max-battle-day-2027/
