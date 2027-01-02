@@ -10,26 +10,8 @@ X-WR-CALDESC:All Pokémon GO Timed Research events\, in your local time\, a
 REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
-UID:duolingo-timed-research-2026
-DTSTAMP:20270101T060202Z
-SUMMARY:[TR] Pokémon GO and Duolingo Timed Research
-DESCRIPTION:Starts at 01:00\, ends at 23:59.\n\nhttps://leekduck.com/events
- /duolingo-timed-research-2026/
-URL:https://leekduck.com/events/duolingo-timed-research-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
- 026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.j
- pg
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20270101
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[TR] Pokémon GO and Duolingo Timed Research
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:earn-xp-every-day
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:[TR] Earn XP Every Day
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/events
  /earn-xp-every-day/
